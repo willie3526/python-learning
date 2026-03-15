@@ -1,2 +1,3 @@
-name = input("Enter your name")
-print("Welcome to your IT lab", name)
+print("Hello Willie , my developer journey has started")
+
+
